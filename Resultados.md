@@ -12,7 +12,8 @@
 
 ## Cobertura de código (JaCoCo)
 
-*(pega aquí la captura del reporte JaCoCo)*
+<img width="1482" height="630" alt="Captura 1" src="https://github.com/user-attachments/assets/f9c05629-678f-4411-90a8-27a2473c6f7d" />
+
 
 - **Cobertura global: 95%** (6 de 148 instrucciones sin cubrir).
 - Paquete `domain.service` (donde vive `Registry`, la lógica de negocio):
@@ -25,7 +26,8 @@ Ampliamente por encima del 80% mínimo exigido por el taller.
 
 ## Pruebas de mutación (PIT)
 
-*(pega aquí la captura del reporte PIT)*
+<img width="1127" height="907" alt="Captura 2" src="https://github.com/user-attachments/assets/d3722892-5daf-4ccb-940e-598395e0fe8b" />
+
 
 - **Mutation score global: 92%** (22 de 24 mutantes eliminados).
 - Paquete `domain.service`: **100%** — cada regla de negocio está
